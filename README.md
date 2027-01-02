@@ -1,5 +1,5 @@
 ## About
-L3 CDA (Software Development), based in France.
+L3 CDA (Software Development), based in France.<br>
 Currently focused on Java and C.
 
 ## Technologies & Tools
@@ -8,5 +8,4 @@ Currently focused on Java and C.
 
 ## Projects
 
-- **issue-resolution-panel** :
-  Web application developed during an internship.
+- **issue-resolution-panel** : Web application developed during an internship.
